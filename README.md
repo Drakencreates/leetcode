@@ -46,6 +46,7 @@
 | [0049-group-anagrams](https://github.com/Drakencreates/leetcode/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/Drakencreates/leetcode/tree/master/0071-simplify-path) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Drakencreates/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Drakencreates/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -159,6 +160,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Drakencreates/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0213-house-robber-ii](https://github.com/Drakencreates/leetcode/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/Drakencreates/leetcode/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Drakencreates/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Drakencreates/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Recursion
 |  |
@@ -209,4 +211,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Drakencreates/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Drakencreates/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
